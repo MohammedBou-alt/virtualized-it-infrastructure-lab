@@ -1,0 +1,39 @@
+# Local secrets and certificates
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+*.kdbx
+id_rsa*
+id_ed25519*
+# Private exports and local data
+*.bak
+*.backup
+*.dump
+*.sql
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.qcow2
+*.vmdk
+*.iso
+config.xml
+**/config.xml
+private/
+backups/
+**/backups/
+volumes/
+**/volumes/
+# Local tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
