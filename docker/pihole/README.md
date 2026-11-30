@@ -21,3 +21,9 @@ volumes:
   pihole_data:
 ```
 Restrict DNS to intended clients using firewall rules; configure an approved external resolver rather than creating a DC01 forwarding loop. Never commit the password or query logs. Review port conflicts with existing DNS services before deployment.
+
+## Visual evidence
+
+![DNS dashboard; blocking efficacy not proven.](../../screenshots/docker/pihole-dashboard.png)
+
+*DNS dashboard; blocking efficacy not proven.*

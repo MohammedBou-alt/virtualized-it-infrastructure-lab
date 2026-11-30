@@ -17,3 +17,9 @@ volumes:
   portainer_data:
 ```
 Docker socket access is highly privileged. Only deploy on a trusted host, restrict the UI, and use valid authentication and certificate trust. Verify local HTTPS response and container state.
+
+## Visual evidence
+
+![Historical environment and container counts.](../../screenshots/docker/portainer-environments.png)
+
+*Historical environment and container counts.*

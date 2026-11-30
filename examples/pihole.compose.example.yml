@@ -1,0 +1,17 @@
+# Illustrative Pi-hole v6 configuration; not a live export.
+services:
+  pihole:
+    image: "${PIHOLE_IMAGE:?Set an approved pinned Pi-hole v6 image}"
+    restart: unless-stopped
+    ports:
+      - "192.168.30.10:53:53/tcp"
+      - "192.168.30.10:53:53/udp"
+      - "192.168.30.10:8080:80/tcp"
+    environment:
+      TZ: "Africa/Casablanca"
+      FTLCONF_dns_listeningMode: "ALL"
+      FTLCONF_webserver_api_password: "${PIHOLE_PASSWORD:?Set a strong local secret}"
+    volumes:
+      - pihole_data:/etc/pihole
+volumes:
+  pihole_data:

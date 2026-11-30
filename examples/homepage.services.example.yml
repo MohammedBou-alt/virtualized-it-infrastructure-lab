@@ -1,0 +1,12 @@
+# Illustrative static Homepage links; no API tokens.
+- Infrastructure & Management:
+    - Portainer:
+        href: https://192.168.30.10:9443
+        description: Container management
+    - Beszel:
+        href: http://192.168.30.10:8090
+        description: Resource monitoring
+- Network & Security:
+    - Pi-hole:
+        href: http://192.168.30.10:8080/admin/
+        description: DNS filtering and statistics

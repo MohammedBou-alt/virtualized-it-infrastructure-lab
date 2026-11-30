@@ -20,3 +20,9 @@ pct list
 Do not publish raw outputs containing upstream addresses, serial numbers or identities.
 
 See [guest inventory](virtual-machines.md).
+
+## Visual evidence
+
+![Node resource utilization and inventory, historical snapshot.](../screenshots/proxmox/proxmox-node-overview.png)
+
+*Node resource utilization and inventory, historical snapshot.*
