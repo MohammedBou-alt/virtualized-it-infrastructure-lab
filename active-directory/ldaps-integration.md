@@ -15,3 +15,9 @@ openssl s_client -connect DC01.ad.home.arpa:636 -servername DC01.ad.home.arpa -v
 pveum realm list
 ```
 The historical certificate and synchronization tests succeeded. Never disable verification to work around trust errors; do not publish bind credentials, private keys or actual account names.
+
+## Visual evidence
+
+![Sync options dialog; credentials redacted, not evidence of successful sync.](../screenshots/active-directory/proxmox-ad-sync.png)
+
+*Sync options dialog; credentials redacted, not evidence of successful sync.*

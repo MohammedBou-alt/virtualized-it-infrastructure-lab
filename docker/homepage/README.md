@@ -13,3 +13,9 @@ Illustrative services.yaml fragment (no API secrets):
         href: http://192.168.30.10:8090
 ```
 Use local secret substitution for authenticated widgets and review certificate trust. Verify widget data, not only the dashboard's HTTP response. Do not publish actual keys.
+
+## Visual evidence
+
+![Service dashboard historical screenshot.](../../screenshots/docker/homepage-dashboard.png)
+
+*Service dashboard historical screenshot.*

@@ -8,7 +8,7 @@
 
 ## Project Overview
 
-An enterprise-style IT infrastructure built in a dedicated virtualized test environment during professional development. The project demonstrates practical systems administration, networking, security, virtualization, centralized identity, containerization and technical troubleshooting. It is not a production deployment.
+An enterprise-style IT infrastructure built in a dedicated virtualized test environment during professional development and an internship period at Librairie Papeterie Nationale (LPN). The project demonstrates practical systems administration, networking, security, virtualization, centralized identity, containerization and technical troubleshooting. It is not a production deployment.
 
 ## Objectives and technology stack
 
@@ -17,6 +17,61 @@ An enterprise-style IT infrastructure built in a dedicated virtualized test envi
 - **Identity and network services:** physical Windows Server 2019, AD DS, LDAPS, Kerberos, DNS, DHCP and relay.
 - **Linux and containers:** Debian 12, Zorin OS, Docker Compose, Portainer, Pi-hole, Homepage, Beszel.
 - **Web and telephony:** Nginx, HTTPS/TLS; FreePBX 17, Asterisk and PJSIP (in progress).
+
+## Project Showcase
+
+Authentic November 2026 captures, cropped or permanently redacted; not live test results.
+
+![Proxmox resource usage and guest inventory](screenshots/proxmox/proxmox-node-overview.png)
+
+*Proxmox resource usage and guest inventory.*
+
+
+<details>
+<summary>pfSense interface and VLAN assignments; MAC addresses redacted</summary>
+
+![pfSense interface and VLAN assignments; MAC addresses redacted](screenshots/pfsense/pfsense-interface-assignments.png)
+
+*pfSense interface and VLAN assignments; MAC addresses redacted.*
+
+</details>
+
+<details>
+<summary>Homepage dashboard and integrated services</summary>
+
+![Homepage dashboard and integrated services](screenshots/docker/homepage-dashboard.png)
+
+*Homepage dashboard and integrated services.*
+
+</details>
+
+<details>
+<summary>Beszel historical monitoring metrics</summary>
+
+![Beszel historical monitoring metrics](screenshots/docker/beszel-monitoring.png)
+
+*Beszel historical monitoring metrics.*
+
+</details>
+
+<details>
+<summary>Linux domain login and home directory creation, account identifiers redacted</summary>
+
+![Linux domain login and home directory creation, account identifiers redacted](screenshots/active-directory/linux-domain-login.png)
+
+*Linux domain login and home directory creation, account identifiers redacted.*
+
+</details>
+
+<details>
+<summary>Nginx lab landing page; not proof of TLS</summary>
+
+![Nginx lab landing page; not proof of TLS](screenshots/web-server/nginx-web-server.png)
+
+*Nginx lab landing page; not proof of TLS.*
+
+</details>
+More evidence: [screenshot index](screenshots/README.md).
 
 ## Network Architecture
 
@@ -125,6 +180,9 @@ Use least privilege, source/destination scoped firewall rules, trusted TLS certi
 | Troubleshooting | [persistent-routing](troubleshooting/persistent-routing.md) · [validation-tests](troubleshooting/validation-tests.md) · [problems-and-solutions](troubleshooting/problems-and-solutions.md) |
 | Screenshots | [README](screenshots/README.md) |
 | Presentation | [README](docs/README.md) |
+| Examples | [Configuration examples](examples/README.md) |
+| Security | [Publication guidance](SECURITY.md) |
+| Review | [Portfolio audit](docs/portfolio-review.md) |
 
 ## Skills demonstrated
 
@@ -136,8 +194,9 @@ Systems administration, network engineering, virtualization, Linux and Windows S
 - Confirm current DC01 gateway and bridge addressing; audit firewall rules and all relevant DHCP scopes.
 - Test DNS blocking separately from forwarding; review denied flows and IPv6.
 - Extend monitoring and backup/restore validation.
-- Add authentic, authorized, sanitized screenshots and presentation assets.
+- Review image publication authorization and add a sanitized presentation when supplied.
+- Revisit withheld photographs and the original architecture archive offline.
 
 ## Disclaimer
 
-This repository documents a professional test lab, not LPN's production infrastructure. No confidential workplace information, credentials or private keys are intentionally included in the authored documentation. Example configurations are clearly marked and must be adapted before deployment. Existing binary assets require separate review before redistribution.
+This repository documents a professional test lab, not LPN's production infrastructure. No confidential workplace information, credentials or private keys are intentionally included in the authored documentation. Example configurations are clearly marked and must be adapted before deployment. Original unredacted images remain in previous Git history; review authorization and historical exposure before sharing.

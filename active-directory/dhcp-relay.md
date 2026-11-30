@@ -22,3 +22,9 @@ The relay forwards client requests to 192.168.60.10; Windows DHCP selects the sc
 The client reconnected and received the reserved address and options. A local DHCP daemon conflict involving UDP 67 was resolved during the project. Validation is specific to VLAN 20, not all scopes.
 
 Use `nmcli device show` on the client and Windows DHCP reservation/lease inspection to revalidate. Review pfSense service status and relay logs if no offer is received.
+
+## Visual evidence
+
+![Relay configuration screenshot; not proof of a lease.](../screenshots/pfsense/pfsense-dhcp-relay.png)
+
+*Relay configuration screenshot; not proof of a lease.*

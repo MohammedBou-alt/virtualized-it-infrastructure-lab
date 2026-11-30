@@ -17,3 +17,9 @@ Apply rules on the ingress interface and consider established state, DNS, NAT an
 The Docker LXC has a separate local firewall because it also touches the upstream network; pfSense alone cannot guarantee isolation. Audit IPv4 and IPv6, startup behavior, default policies and denied flows before claiming complete isolation.
 
 See [aliases](aliases.md), [Docker security](../docker/security.md).
+
+## Visual evidence
+
+![Partial historical CLIENTS rule view; not a full policy export.](../screenshots/pfsense/pfsense-firewall-rules.png)
+
+*Partial historical CLIENTS rule view; not a full policy export.*

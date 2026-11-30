@@ -17,3 +17,9 @@ kinit TEST_USER@AD.HOME.ARPA
 klist
 ```
 The commands are a reproducibility guide, not fabricated output. The validated result was a domain identity and a fresh TGT.
+
+## Visual evidence
+
+![Historical login and home directory creation, identities redacted.](../screenshots/active-directory/linux-domain-login.png)
+
+*Historical login and home directory creation, identities redacted.*

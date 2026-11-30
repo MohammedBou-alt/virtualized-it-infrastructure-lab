@@ -11,3 +11,9 @@ ss -lntp
 systemctl status nginx
 ```
 See [TLS](https-tls.md). No production application or public exposure is claimed.
+
+## Visual evidence
+
+![Lab landing page; this capture alone does not validate HTTPS.](../screenshots/web-server/nginx-web-server.png)
+
+*Lab landing page; this capture alone does not validate HTTPS.*
